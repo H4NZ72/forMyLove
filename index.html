@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Untuk Ayuu ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Segoe UI',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+overflow:hidden;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(15px);
+padding:35px;
+border-radius:25px;
+width:90%;
+max-width:700px;
+text-align:center;
+color:white;
+box-shadow:0 0 30px rgba(0,0,0,0.2);
+}
+
+h1{
+font-size:3rem;
+margin-bottom:15px;
+}
+
+p{
+line-height:1.8;
+margin:15px 0;
+font-size:1.1rem;
+}
+
+button{
+margin-top:20px;
+padding:15px 30px;
+border:none;
+border-radius:50px;
+background:white;
+color:#ff4d6d;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+.hidden{
+display:none;
+margin-top:25px;
+font-size:1.3rem;
+font-weight:bold;
+animation:fadeIn 1s;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 5s linear infinite;
+opacity:0.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+}
+100%{
+transform:translateY(-100px);
+}
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>Untuk Ayuu ❤️</h1>
+
+<p>
+Hai sayang...
+</p>
+
+<p>
+Saya tahu saya ada buat awak merajuk dan saya minta maaf.
+Kadang-kadang saya buat silap tanpa sedar yang tindakan saya
+boleh lukakan hati awak.
+</p>
+
+<p>
+Tapi satu benda yang saya nak awak tahu,
+saya tak pernah berniat nak sakitkan hati awak.
+Awak terlalu berharga untuk saya kehilangan.
+</p>
+
+<p>
+Saya mungkin bukan lelaki yang sempurna,
+tapi saya sentiasa nak belajar jadi yang terbaik untuk awak.
+</p>
+
+<p>
+Kalau boleh diputarkan masa,
+saya akan pilih untuk tak buat benda yang buat awak sedih.
+</p>
+
+<button onclick="showLove()">
+Tekan Sini Kalau Ayuu Masih Sayang Saya 🥺
+</button>
+
+<div id="love" class="hidden">
+❤️ Saya Sayang Awak Banyak-Banyak ❤️
+<br><br>
+Boleh Tak Maafkan Saya?
+</div>
+
+</div>
+
+<script>
+
+function showLove(){
+document.getElementById("love").style.display="block";
+createHearts();
+}
+
+function createHearts(){
+for(let i=0;i<40;i++){
+
+let heart=document.createElement("div");
+
+heart.innerHTML="❤️";
+heart.classList.add("heart");
+
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=
+(Math.random()*3+2)+"s";
+
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},5000);
+
+}
+}
+
+</script>
+
+</body>
+</html>
